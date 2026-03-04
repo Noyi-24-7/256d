@@ -1066,6 +1066,7 @@ class _ShellWidgetState extends State<ShellWidget> {
                           child: Column(
                             mainAxisSize: MainAxisSize.max,
                             children: [
+                              // Right Empty state that shows when the user is on home on desktop view.
                               if (((MediaQuery.sizeOf(context).width >=
                                           1440.0) &&
                                       (FFAppState().pageState == 'home')) ||
@@ -1129,6 +1130,8 @@ class _ShellWidgetState extends State<ShellWidget> {
                                     ),
                                   ),
                                 ),
+
+                              // The Type UPI container that shows when the user clicks the Type_UPI_Button.
                               if (((MediaQuery.sizeOf(context).width >=
                                           1440.0) &&
                                       (FFAppState().pageState == 'type_upi')) ||
