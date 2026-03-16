@@ -22,9 +22,15 @@ class FFAppState extends ChangeNotifier {
 
   /// For knowing what "screen" the user is on or what right panel is active at
   /// the time
-  String _pageState = 'type_upi';
+  String _pageState = 'home';
   String get pageState => _pageState;
   set pageState(String value) {
     _pageState = value;
+  }
+
+  bool _addComment = false;
+  bool get addComment => _addComment;
+  set addComment(bool value) {
+    _addComment = value;
   }
 }
