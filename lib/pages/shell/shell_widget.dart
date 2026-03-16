@@ -1870,7 +1870,7 @@ class _ShellWidgetState extends State<ShellWidget> {
                                                         CrossAxisAlignment
                                                             .start,
                                                     children: [
-                                                      // This is a text to show the back name and a part of the merchant's account number.
+                                                      // This is a text to show the bank name and a part of the merchant's account number.
                                                       Text(
                                                         'Axis Bank - 2309',
                                                         style:
